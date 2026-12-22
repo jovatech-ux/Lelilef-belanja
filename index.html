@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SHOPING MURAH MERIAH</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- SPLASH SCREEN -->
+<div id="splash-screen">
+    <div class="splash-content">
+        <div class="splash-logo">🛍️</div>
+        <h1>LELILEF BELANJA</h1>
+        <p>Marketplace Terlengkap Anak Lelilef</p>
+
+        <div class="loading-bar">
+            <div class="loading-progress"></div>
+        </div>
+
+        <small>Mencari barang terbaik untuk Anda... </small>
+    </div>
+</div>
+
+<div class="top-strip">
+  🔥 PROMO KHUSUS AKHIR TAHUN
+</div>
+
+<header class="header">
+  <div class="logo"> <span>Lelilef Belanja</span></div>
+
+  <input type="search" id="searchInput"
+    placeholder="Cari Barang impianmu...">
+
+  <button id="cartButton">
+    🛒 <span id="cartCount">0</span>
+  </button>
+</header>
+
+<main>
+
+  <section class="banner">
+    <div>
+      <small>FLASH SALE • EDISI TERBATAS</small>
+      <h1>Barang Murah<br>Kualitas Terjamin!</h1>
+      <p>Barang langka, stok terbatas, kualitas perlu dipertanyakan </p>
+      <a href="#products">Belanja Sekarang →</a>
+    </div>
+    <div class="discount">90%<br><small>OFF</small></div>
+  </section>
+
+  <div class="notice">
+    ℹ️ Marketplace Lelilef Sawai
+  </div>
+
+  <section class="benefits">
+    <div>🚚<b>Pengiriman cepat</b><small>Kalau orangnya mau jalan</small></div>
+    <div>🛡️<b>Garansi senyum</b><small>Berlaku di grup saja</small></div>
+    <div>💸<b>Harga bersahabat</b><small>Bisa nego pakai traktiran</small></div>
+  </section>
+
+  <section class="heading" id="products">
+    <div>
+      <small>PILIHAN TOKO</small>
+      <h2>Produk Pilihan Hari Ini</h2>
+    </div>
+    <span id="productTotal">4 produk</span>
+  </section>
+
+  <nav class="categories">
+    <button class="active" data-category="Semua">Semua</button>
+    <button data-category="Operator">Operator</button>
+    <button data-category="Bintang5">Bintang5</button>
+    <button data-category="Edisi Parkiran">Edisi Parkiran</button>
+  </nav>
+
+  <section class="product-grid" id="productGrid"></section>
+
+  <div class="seller-note">
+    🏪 <div>
+      <b>Jual beli Barang Murah</b>
+      <p>Foto dan nama produk bisa ditambahkan melalui script.js.</p>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <h3>LELILEF BELANJA</h3>
+  <p>Marketplace Lelilef Sawai</p>
+  <small>© 2026 Tempat Belanja impianmu.</small>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<!-- DETAIL PRODUK -->
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <button class="close" id="modalClose">×</button>
+    <img id="modalImage" src="" alt="">
+    <div class="modal-info">
+      <small id="modalCategory"></small>
+      <h2 id="modalName"></h2>
+      <h3 id="modalPrice"></h3>
+      <p id="modalDescription"></p>
+      <div id="modalSpecs"></div>
+      <button class="buy-button" id="modalBuy">BELI SEKARANG</button>
+      <small>Transaksi Haram.</small>
+    </div>
+  </div>
+</div>
+
+<!-- CHECKOUT PRANK -->
+<div class="checkout" id="checkout">
+  <div class="checkout-box">
+    <div style="font-size:45px">📦</div>
+    <h2 id="checkoutTitle">Memproses pesanan...</h2>
+    <p id="checkoutText">Menghubungi gudang parkiran...</p>
+
+    <div class="progress">
+      <div id="progressBar"></div>
+    </div>
+
+    <div id="checkoutResult">
+      <div style="font-size:55px"></div>
+      <h2>SALDO ANDA TIDAK MENCUKUPI!</h2>
+      <p>PEMBAYARAN WAJIB MENGGUNAKAN CELANA DALAM JUMALI.</p>
+      <button class="buy-button" id="backToShop">KEMBALI KE TOKO</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
